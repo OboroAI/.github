@@ -22,5 +22,17 @@
 <h3 align="center">On Hugging Face</h3>
 
 <p align="center">
+  <strong>Models:</strong>
   <a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a>
+  ·
+  <a href="https://huggingface.co/oboro-ai/Oboro-MERT-V1-Expansion">Oboro-MERT-V1-Expansion</a>
+</p>
+
+<p align="center">
+  <strong>Datasets:</strong>
+  <a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/biscet/biscet#ai-projects-models--datasets">All-time download counts</a>
 </p>
