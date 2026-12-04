@@ -21,6 +21,8 @@
 
 <h3 align="center">On Hugging Face</h3>
 
+<!-- HF_ALL_TIME_DOWNLOADS:START -->
+
 <p align="center">
   <strong>Models:</strong>
   <a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a>
@@ -36,3 +38,5 @@
 <p align="center">
   <a href="https://github.com/biscet/biscet#ai-projects-models--datasets">All-time download counts</a>
 </p>
+
+<!-- HF_ALL_TIME_DOWNLOADS:END -->
