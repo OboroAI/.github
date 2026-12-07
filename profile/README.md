@@ -25,16 +25,16 @@
 
 <p align="center">
   <strong>Models:</strong>
-  <a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a> (851 downloads)
+  <a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a> (860 downloads)
   ·
-  <a href="https://huggingface.co/oboro-ai/Oboro-MERT-V1-Expansion">Oboro-MERT-V1-Expansion</a> (147 downloads)
+  <a href="https://huggingface.co/oboro-ai/Oboro-MERT-V1-Expansion">Oboro-MERT-V1-Expansion</a> (152 downloads)
 </p>
 
 <p align="center">
   <strong>Datasets:</strong>
-  <a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a> (85 downloads)
+  <a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a> (90 downloads)
 </p>
 
-<p align="center"><strong>All-time downloads: 1,083</strong></p>
+<p align="center"><strong>All-time downloads: 1,102</strong></p>
 
 <!-- HF_ALL_TIME_DOWNLOADS:END -->
