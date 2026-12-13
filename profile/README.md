@@ -27,6 +27,8 @@
   <strong>Models:</strong>
   <a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a> (985 downloads)
   ·
+  <a href="https://huggingface.co/oboro-ai/Oboro-CLAP-SBS">Oboro-CLAP-SBS</a> (0 downloads)
+  ·
   <a href="https://huggingface.co/oboro-ai/Oboro-MERT-SBS">Oboro-MERT-SBS</a> (173 downloads)
 </p>
 
