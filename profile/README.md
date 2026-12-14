@@ -30,6 +30,8 @@
   <a href="https://huggingface.co/oboro-ai/Oboro-CLAP-SBS">Oboro-CLAP-SBS</a> (0 downloads)
   ·
   <a href="https://huggingface.co/oboro-ai/Oboro-MERT-SBS">Oboro-MERT-SBS</a> (173 downloads)
+  ·
+  <a href="https://huggingface.co/oboro-ai/Oboro-MuQ-SBS">Oboro-MuQ-SBS</a> (0 downloads)
 </p>
 
 <p align="center">
