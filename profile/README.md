@@ -25,26 +25,26 @@
 
 <p align="center">
   <strong>Models:</strong>
-  <a href="https://huggingface.co/oboro-ai/Oboro-Aria-1.0">Oboro-Aria-1.0</a> (625 downloads)
+  <a href="https://huggingface.co/oboro-ai/Oboro-Aria-1.0">Oboro-Aria-1.0</a> (659 downloads)
   ·
-  <a href="https://huggingface.co/oboro-ai/Oboro-Aria-1.1">Oboro-Aria-1.1</a> (1,031 downloads)
+  <a href="https://huggingface.co/oboro-ai/Oboro-Aria-1.1">Oboro-Aria-1.1</a> (1,034 downloads)
   ·
-  <a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a> (1,533 downloads)
+  <a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a> (1,820 downloads)
   ·
-  <a href="https://huggingface.co/oboro-ai/Oboro-CLAP-SBS">Oboro-CLAP-SBS</a> (268 downloads)
+  <a href="https://huggingface.co/oboro-ai/Oboro-CLAP-SBS">Oboro-CLAP-SBS</a> (273 downloads)
   ·
-  <a href="https://huggingface.co/oboro-ai/Oboro-MERT-SBS">Oboro-MERT-SBS</a> (626 downloads)
+  <a href="https://huggingface.co/oboro-ai/Oboro-MERT-SBS">Oboro-MERT-SBS</a> (633 downloads)
   ·
-  <a href="https://huggingface.co/oboro-ai/Oboro-MuQ-SBS">Oboro-MuQ-SBS</a> (667 downloads)
+  <a href="https://huggingface.co/oboro-ai/Oboro-MuQ-SBS">Oboro-MuQ-SBS</a> (668 downloads)
 </p>
 
 <p align="center">
   <strong>Datasets:</strong>
-  <a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Benchmark">SBS-Music-Benchmark</a> (548 downloads)
+  <a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Benchmark">SBS-Music-Benchmark</a> (580 downloads)
   ·
-  <a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a> (780 downloads)
+  <a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a> (853 downloads)
 </p>
 
-<p align="center"><strong>All-time downloads: 6,078</strong></p>
+<p align="center"><strong>All-time downloads: 6,520</strong></p>
 
 <!-- HF_ALL_TIME_DOWNLOADS:END -->
