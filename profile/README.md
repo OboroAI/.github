@@ -40,11 +40,11 @@
 
 <p align="center">
   <strong>Datasets:</strong>
-  <a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Benchmark">SBS-Music-Benchmark</a> (603 downloads)
+  <a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Benchmark">SBS-Music-Benchmark</a> (711 downloads)
   ·
-  <a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a> (981 downloads)
+  <a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a> (1,064 downloads)
 </p>
 
-<p align="center"><strong>All-time downloads: 6,918</strong></p>
+<p align="center"><strong>All-time downloads: 7,109</strong></p>
 
 <!-- HF_ALL_TIME_DOWNLOADS:END -->
